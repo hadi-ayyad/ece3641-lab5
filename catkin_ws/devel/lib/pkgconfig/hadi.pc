@@ -1,0 +1,8 @@
+prefix=/home/hadi/ece3641-2025-03/catkin_ws/devel
+
+Name: hadi
+Description: Description of hadi
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
